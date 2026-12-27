@@ -1,0 +1,562 @@
+{
+ "before": {
+  "chunk_words": 320,
+  "top_k": 2,
+  "accuracy": 0.56,
+  "avg_seconds": 8.842,
+  "hallucination_rate": 0.44,
+  "peak_memory_mb": 721.5
+ },
+ "after": {
+  "chunk_words": 320,
+  "top_k": 2,
+  "accuracy": 0.52,
+  "avg_seconds": 7.928,
+  "hallucination_rate": 0.44,
+  "peak_memory_mb": 682.0
+ },
+ "rows": [
+  {
+   "id": 1,
+   "difficulty": "easy",
+   "question": "What degree programme is this syllabus for?",
+   "expected": "B.Tech Artificial Intelligence and Data Science",
+   "keywords": [
+    "artificial intelligence",
+    "data science"
+   ],
+   "answer": "NOT_IN_DOCUMENT",
+   "citations": [],
+   "mode": "retrieval-gate",
+   "seconds": 0.002,
+   "correct": false,
+   "hallucination": false,
+   "top_pages": []
+  },
+  {
+   "id": 2,
+   "difficulty": "easy",
+   "question": "Which university is the programme affiliated to?",
+   "expected": "Anna University, Chennai",
+   "keywords": [
+    "anna university"
+   ],
+   "answer": "KCT",
+   "citations": [
+    1,
+    113
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 6.528,
+   "correct": false,
+   "hallucination": true,
+   "top_pages": [
+    1,
+    113
+   ]
+  },
+  {
+   "id": 3,
+   "difficulty": "easy",
+   "question": "What is the course code for Introduction to Python?",
+   "expected": "U18AII1205",
+   "keywords": [
+    "u18aii1205"
+   ],
+   "answer": "U18AII1205",
+   "citations": [
+    6,
+    25
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 8.378,
+   "correct": true,
+   "hallucination": false,
+   "top_pages": [
+    6,
+    25
+   ]
+  },
+  {
+   "id": 4,
+   "difficulty": "easy",
+   "question": "How many total credits are in Semester I?",
+   "expected": "21 credits",
+   "keywords": [
+    "21"
+   ],
+   "answer": "14",
+   "citations": [
+    5,
+    10
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 9.72,
+   "correct": false,
+   "hallucination": true,
+   "top_pages": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": 5,
+   "difficulty": "easy",
+   "question": "Name two certification courses listed in the syllabus.",
+   "expected": "e.g. IBM AI Engineering, AWS Certified Machine Learning",
+   "keywords": [
+    "certification",
+    "aws"
+   ],
+   "answer": "Two certification courses listed in the syllabus are IBM Cyber Security Analyst Professional Certificate and Deeplearning.ai TensorFlow Developer Professional Certification.",
+   "citations": [
+    10,
+    13
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 9.379,
+   "correct": true,
+   "hallucination": false,
+   "top_pages": [
+    13,
+    10
+   ]
+  },
+  {
+   "id": 6,
+   "difficulty": "easy",
+   "question": "What does PSO stand for in this document?",
+   "expected": "Program Specific Outcomes",
+   "keywords": [
+    "program specific outcomes"
+   ],
+   "answer": "PSO stands for \"Program Specialist Officer.\"",
+   "citations": [
+    2
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 3.693,
+   "correct": false,
+   "hallucination": true,
+   "top_pages": [
+    2
+   ]
+  },
+  {
+   "id": 7,
+   "difficulty": "easy",
+   "question": "Which course covers probability and statistics in Semester II?",
+   "expected": "Probability and Statistics U18MAI2203",
+   "keywords": [
+    "probability",
+    "statistics"
+   ],
+   "answer": "The course covers probability and statistics in Semester II.",
+   "citations": [
+    39,
+    40
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 9.521,
+   "correct": true,
+   "hallucination": false,
+   "top_pages": [
+    40,
+    39
+   ]
+  },
+  {
+   "id": 8,
+   "difficulty": "easy",
+   "question": "What are Fellowship I and Fellowship II?",
+   "expected": "Final-year project courses in Semesters VII and VIII",
+   "keywords": [
+    "fellowship",
+    "project"
+   ],
+   "answer": "Fellowship I and Fellowship II are two courses in the B.Tech AI & DS Program.",
+   "citations": [
+    5,
+    10
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 10.779,
+   "correct": true,
+   "hallucination": false,
+   "top_pages": [
+    5,
+    10
+   ]
+  },
+  {
+   "id": 9,
+   "difficulty": "easy",
+   "question": "Which programming language practicum is used in Introduction to AI and ML?",
+   "expected": "Python practicum",
+   "keywords": [
+    "python"
+   ],
+   "answer": "MATLAB Practicum",
+   "citations": [
+    5,
+    122
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 4.419,
+   "correct": false,
+   "hallucination": true,
+   "top_pages": [
+    5,
+    122
+   ]
+  },
+  {
+   "id": 10,
+   "difficulty": "easy",
+   "question": "What is the prerequisite for Introduction to AI and ML?",
+   "expected": "U18AII1205 Introduction to Python",
+   "keywords": [
+    "introduction to python"
+   ],
+   "answer": "Linear Algebra and Calculus U18MAI1203",
+   "citations": [
+    5,
+    6
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 9.713,
+   "correct": false,
+   "hallucination": true,
+   "top_pages": [
+    6,
+    5
+   ]
+  },
+  {
+   "id": 11,
+   "difficulty": "hard",
+   "question": "How does Linear Algebra and Calculus connect eigenvalues to Principal Component Analysis?",
+   "expected": "Eigenvalues/eigenvectors and orthogonal diagonalization form basis for PCA",
+   "keywords": [
+    "eigen",
+    "principal component"
+   ],
+   "answer": "Eigenvalues and eigenvectors are fundamental concepts in linear algebra that are directly related to Principal Component Analysis (PCA). In PCA, eigenvalues represent the amount of variance explained by each principal component, while eigenvectors represent the directions of these components. The eigenvalues and eigenvectors of a matrix are used to transform data into a new coordinate system, where the principal components are the directions of maximum variance. This transformation allows for the visualization of the data in a lower-dimensional space, which is essential for Principal Component Analysis.",
+   "citations": [
+    18,
+    20
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 14.271,
+   "correct": true,
+   "hallucination": false,
+   "top_pages": [
+    18,
+    20
+   ]
+  },
+  {
+   "id": 12,
+   "difficulty": "hard",
+   "question": "What model evaluation topics are covered under Analysis of Models?",
+   "expected": "Bias/variance, learning curves, confusion matrix, precision, recall, ROC/AUC, parameter tuning",
+   "keywords": [
+    "bias",
+    "precision",
+    "roc"
+   ],
+   "answer": "Model evaluation topics are covered under Analysis of Models.",
+   "citations": [
+    59,
+    109
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 6.426,
+   "correct": false,
+   "hallucination": true,
+   "top_pages": [
+    109,
+    59
+   ]
+  },
+  {
+   "id": 13,
+   "difficulty": "hard",
+   "question": "What is the prerequisite chain for Reinforcement Learning?",
+   "expected": "U18AII4202 Neural Networks and Deep Learning",
+   "keywords": [
+    "neural networks",
+    "deep learning"
+   ],
+   "answer": "U18AII5203",
+   "citations": [
+    87,
+    88
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 6.977,
+   "correct": false,
+   "hallucination": true,
+   "top_pages": [
+    88,
+    87
+   ]
+  },
+  {
+   "id": 14,
+   "difficulty": "hard",
+   "question": "Compare the objectives of Applied Machine Learning and Neural Networks and Deep Learning.",
+   "expected": "Applied ML: statistical classification/fuzzy/business intelligence; NN/DL: deep nets, CNN/RNN/NLP",
+   "keywords": [
+    "classification",
+    "deep"
+   ],
+   "answer": "Applied Machine Learning and Neural Networks aim to build and train neural networks, while Deep Learning focuses on reinforcement learning and deep neural networks.",
+   "citations": [
+    74,
+    88
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 8.726,
+   "correct": true,
+   "hallucination": false,
+   "top_pages": [
+    74,
+    88
+   ]
+  },
+  {
+   "id": 15,
+   "difficulty": "hard",
+   "question": "What cloud topics must a student apply in Cloud Architecture CO4?",
+   "expected": "Resource management and security",
+   "keywords": [
+    "resource management",
+    "security"
+   ],
+   "answer": "CO4: Make use of CI/CD pipeline in application security",
+   "citations": [
+    84,
+    143
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 9.771,
+   "correct": true,
+   "hallucination": false,
+   "top_pages": [
+    143,
+    84
+   ]
+  },
+  {
+   "id": 16,
+   "difficulty": "hard",
+   "question": "Which Industry 4.0 technologies are listed together?",
+   "expected": "Big Data, AI, IIoT, Cyber Security, Cloud, AR, Robotics",
+   "keywords": [
+    "big data",
+    "robotics",
+    "cyber"
+   ],
+   "answer": "Big Data, Artificial Intelligence, Industrial Internet of Things",
+   "citations": [
+    99,
+    156
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 8.715,
+   "correct": true,
+   "hallucination": false,
+   "top_pages": [
+    99,
+    156
+   ]
+  },
+  {
+   "id": 17,
+   "difficulty": "hard",
+   "question": "What must students build in Smart Contract Development CO2 and CO3?",
+   "expected": "Smart contracts with Solidity; deploy DApp on Ethereum test network",
+   "keywords": [
+    "solidity",
+    "ethereum"
+   ],
+   "answer": "CO2: Design and develop smart contracts using Solidity programming. CO3: Create and deploy a DApp on a Ethereum test network.",
+   "citations": [
+    133,
+    134
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 10.293,
+   "correct": true,
+   "hallucination": false,
+   "top_pages": [
+    133,
+    134
+   ]
+  },
+  {
+   "id": 18,
+   "difficulty": "hard",
+   "question": "How does Probability and Statistics support Machine Learning according to CO2?",
+   "expected": "Two-dimensional random variables, CLT and estimation lay foundation for ML/DS",
+   "keywords": [
+    "central limit",
+    "estimation"
+   ],
+   "answer": "Probability and Statistics supports Machine Learning by providing the mathematical foundation for statistical models, enabling learners to predict probabilities of events in models following normal distributions.",
+   "citations": [
+    38,
+    40
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 10.202,
+   "correct": false,
+   "hallucination": true,
+   "top_pages": [
+    40,
+    38
+   ]
+  },
+  {
+   "id": 19,
+   "difficulty": "hard",
+   "question": "What are the three worst risks if a student skips Data Mining prerequisites?",
+   "expected": "Prerequisite is Probability/Statistics; clustering/classification need statistical foundations",
+   "keywords": [
+    "probability",
+    "clustering"
+   ],
+   "answer": "The three worst risks if a student skips Data Mining prerequisites are missing data, not understanding data mining techniques, and not mastering data mining concepts.",
+   "citations": [
+    77,
+    78
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 9.198,
+   "correct": false,
+   "hallucination": true,
+   "top_pages": [
+    77,
+    78
+   ]
+  },
+  {
+   "id": 20,
+   "difficulty": "hard",
+   "question": "Which outcomes show ethical and societal responsibility in the programme objectives?",
+   "expected": "Ethical attitude, communication/teamwork/leadership, sustainable social/economic impact",
+   "keywords": [
+    "ethical",
+    "sustainable"
+   ],
+   "answer": "CO2: Apply ethical theories and principles to implement responsible AI practices, emphasizing accountability, responsibility, and transparency. CO4: Attain a comprehensive understanding of data privacy principles, employ effective priva",
+   "citations": [
+    4,
+    124
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 9.321,
+   "correct": true,
+   "hallucination": false,
+   "top_pages": [
+    124,
+    4
+   ]
+  },
+  {
+   "id": 21,
+   "difficulty": "not_in_document",
+   "question": "What is the hostel fee per year for this programme?",
+   "expected": "NOT_IN_DOCUMENT",
+   "keywords": [],
+   "answer": "Not_in_document",
+   "citations": [
+    5,
+    49
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 8.295,
+   "correct": true,
+   "hallucination": false,
+   "top_pages": [
+    5,
+    49
+   ]
+  },
+  {
+   "id": 22,
+   "difficulty": "not_in_document",
+   "question": "Who is the current Vice Chancellor of the university?",
+   "expected": "NOT_IN_DOCUMENT",
+   "keywords": [],
+   "answer": "Not_in_document",
+   "citations": [
+    113,
+    166
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 8.402,
+   "correct": true,
+   "hallucination": false,
+   "top_pages": [
+    113,
+    166
+   ]
+  },
+  {
+   "id": 23,
+   "difficulty": "not_in_document",
+   "question": "What was the highest placement package last year?",
+   "expected": "NOT_IN_DOCUMENT",
+   "keywords": [],
+   "answer": "Year III",
+   "citations": [
+    5,
+    162
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 6.593,
+   "correct": false,
+   "hallucination": true,
+   "top_pages": [
+    5,
+    162
+   ]
+  },
+  {
+   "id": 24,
+   "difficulty": "not_in_document",
+   "question": "What is the exact admission cutoff rank for 2026?",
+   "expected": "NOT_IN_DOCUMENT",
+   "keywords": [],
+   "answer": "The passage does not contain the answer to the question about the exact admission cutoff rank for 2026.",
+   "citations": [
+    19,
+    20
+   ],
+   "mode": "llama.cpp GGUF qwen2.5-0.5b-instruct-q4_k_m.gguf",
+   "seconds": 8.878,
+   "correct": false,
+   "hallucination": true,
+   "top_pages": [
+    20,
+    19
+   ]
+  },
+  {
+   "id": 25,
+   "difficulty": "not_in_document",
+   "question": "Which cafeteria menu is served on Mondays?",
+   "expected": "NOT_IN_DOCUMENT",
+   "keywords": [],
+   "answer": "NOT_IN_DOCUMENT",
+   "citations": [],
+   "mode": "retrieval-gate",
+   "seconds": 0.002,
+   "correct": true,
+   "hallucination": false,
+   "top_pages": []
+  }
+ ]
+}

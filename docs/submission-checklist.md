@@ -1,0 +1,11 @@
+# Submission checklist
+- [ ] GitHub repo public, README run steps tested
+- [ ] evaluation.xlsx + university-scoring.xlsx in Drive folder
+- [ ] one-page-note.pdf in Drive folder
+- [ ] 3-min demo/pitch video recorded by Josh
+- [ ] 1–2 min interview video recorded by Josh (face visible)
+- [ ] Drive folder named: AI and Data Science Intern, <full name>, Mangalore
+- [ ] Folder set "Anyone with the link can view", tested in private window
+- [ ] Form submitted before Mon 28 Dec 2026 deadline
+- [ ] AI tools disclosure included; Josh can explain every line live
+- [ ] No fee paid; no school/university contacted claiming to represent Reducate
